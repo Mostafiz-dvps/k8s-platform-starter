@@ -1,2 +1,1 @@
-# k8s-platform-starter
-Production-grade Kubernetes platform on AKS — provisioned with Terraform, deployed via Helm and GitHub Actions CI/CD, monitored with Prometheus and Grafana.
+A production-style Kubernetes platform starter built on Azure AKS. Covers infrastructure provisioning with Terraform, multi-service Helm deployments, automated CI/CD via GitHub Actions, TLS with cert-manager, and full observability with Prometheus + Grafana.
